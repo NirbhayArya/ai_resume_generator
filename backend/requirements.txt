@@ -1,0 +1,15 @@
+fastapi
+pydantic
+pydantic-settings
+uvicorn
+sqlalchemy
+python-jose[cryptography]
+bcrypt==3.2.2
+passlib[bcrypt]==1.7.4
+python-dotenv
+python-multipart
+pymupdf
+langchain>=0.2.0
+langchain-core>=0.2.0
+langchain-community>=0.2.0
+langchain-mistralai>=0.2.0

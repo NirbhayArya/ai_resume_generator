@@ -1,0 +1,6 @@
+{
+  "name": "AI Resume Builder",
+  "description": "A modern AI-powered resume builder to create, structure, and tailor ATS-friendly resumes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
