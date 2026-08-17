@@ -472,8 +472,8 @@ Never commit `.env` or API keys to version control.
 Clone the repository:
 
 ```bash
-git clone <repository-url>
-cd resumeforge-ai
+git clone https://github.com/NirbhayArya/ai_resume_generator.git
+cd backend
 ```
 
 Create the virtual environment and install dependencies using your preferred Python environment/package manager.
@@ -523,7 +523,7 @@ uv run alembic upgrade head
 Start the FastAPI server:
 
 ```bash
-uv run uvicorn app.main:app --reload
+uv run main.py
 ```
 
 The API will be available at:
